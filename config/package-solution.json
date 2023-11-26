@@ -1,0 +1,40 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/package-solution.schema.json",
+  "solution": {
+    "name": "AgCe training materials",
+    "id": "14a5faae-8e86-4c1e-bd2e-814c0eeadc8e",
+    "version": "1.0.0.35",
+    "includeClientSideAssets": true,
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "developer": {
+      "name": "",
+      "websiteUrl": "",
+      "privacyUrl": "",
+      "termsOfUseUrl": "",
+      "mpnId": "Undefined-1.14.0"
+    },
+    "metadata": {
+      "shortDescription": {
+        "default": "AgCe Training Materials description"
+      },
+      "longDescription": {
+        "default": "AgCe Training Materials description"
+      },
+      "screenshotPaths": [],
+      "videoUrl": "",
+      "categories": []
+    },
+    "features": [
+      {
+        "title": "AgCe training materials",
+        "description": "The feature that activates elements of the ag-ce-training-materials solution.",
+        "id": "1f0dc134-854b-4ff6-99ff-fcf675b2d771",
+        "version": "1.0.0.35"
+      }
+    ]
+  },
+  "paths": {
+    "zippedPackage": "solution/AgCeTrainingMaterials.sppkg"
+  }
+}

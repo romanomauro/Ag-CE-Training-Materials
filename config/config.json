@@ -1,0 +1,73 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/spfx-build/config.2.0.schema.json",
+  "version": "2.0",
+  "bundles": {
+    "ag-ce-training-materials-web-part": {
+      "components": [
+        {
+          "entrypoint": "./lib/webparts/agCeTrainingMaterials/AgCeTrainingMaterialsWebPart.js",
+          "manifest": "./src/webparts/agCeTrainingMaterials/AgCeTrainingMaterialsWebPart.manifest.json"
+        }
+      ]
+    }
+  },
+  "externals": {
+    "jquery": {
+      "path": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.3/jquery.js",
+      "globalName": "jQuery"
+    },
+    "sp-init": {
+      "path": "https://cnhind.sharepoint.com/_layouts/15/init.js",
+      "globalName": "$_global_init"
+    },
+    "microsoft-ajax": {
+      "path": "https://cnhind.sharepoint.com/_layouts/15/MicrosoftAjax.js",
+      "globalName": "Sys",
+      "globalDependencies": [
+        "sp-init"
+      ]
+    },
+    "sp-runtime": {
+      "path": "https://cnhind.sharepoint.com/_layouts/15/SP.Runtime.js",
+      "globalName": "SP",
+      "globalDependencies": [
+        "microsoft-ajax"
+      ]
+    },
+    "sharepoint": {
+      "path": "https://cnhind.sharepoint.com/_layouts/15/SP.js",
+      "globalName": "SP",
+      "globalDependencies": [
+        "sp-runtime"
+      ]
+    },
+    "sp-taxonomy": {
+      "path": "https://cnhind.sharepoint.com/_layouts/15/SP.Taxonomy.js",
+      "globalName": "SP",
+      "globalDependencies": [
+        "sharepoint"
+      ]
+    },
+    "camljs": {
+      "path": "./src/webparts/agCeTrainingMaterials/Scripts/camljs.js",
+      "globalName": "Camljs"
+    },
+    "jqx": {
+      "path": "./src/webparts/agCeTrainingMaterials/Scripts/jqwidgets/jqx-all.js",
+      "globalName": "Jqx",
+      "globalDependencies": [
+        "jquery"
+      ]
+    },
+    "TMCWP": {
+      "path": "./src/webparts/agCeTrainingMaterials/TMCWP.js",
+      "globalName": "TMCWP",
+      "globalDependencies": [
+        "jquery"
+      ]
+    }
+  },
+  "localizedResources": {
+    "AgCeTrainingMaterialsWebPartStrings": "lib/webparts/agCeTrainingMaterials/loc/{locale}.js"
+  }
+}

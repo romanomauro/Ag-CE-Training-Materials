@@ -1,0 +1,722 @@
+.TMCWPContainer {
+	width: 100%;
+	height: 100%;
+}
+
+.TMCWPContainerDone {
+	width: 100%;
+	height: 100%;
+}
+
+.TMCWPMainPanel {
+    border-width: 1px;
+}
+
+.TMCWPPOPText {
+	font-size: 12px;
+	text-align: justify;
+	font-style: italic;
+	display: none;
+}
+
+.TMCWPPOPText.TMCWPactive {
+	display: block;
+}
+
+.TMCWPAdminPanel {
+    border-style: groove;
+	width: 100%;
+	height: auto;
+	overflow: auto;
+	display: none;
+	margin-top: 10px;
+	-moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.TMCWPAdminPanel.TMCWPactive {
+	display: block;
+}
+
+.TMCWPHeaderPanel {
+    background-color: #6c6e70;
+    height: 30px;
+    color: #ffffff;
+}
+
+.TMCWPHeaderAdminPanel {
+	width: 100%;
+}
+
+H2.TMCWPchoose {
+    margin: 0px;
+    margin-top: 3px;
+    text-align: left;
+}
+
+.TMCWPchoose {
+    font-family: "Segoe UI",Tahoma,Verdana,sans-serif;
+    font-size: 10pt !important;
+    text-align: justify;
+}
+
+.TMCWPchooseAdmin {
+    margin-top: 0px !important;
+    padding-top: 5px;
+    padding-left: 5px;
+}
+
+.TMCWPchoose.TMCWPsearch {
+	height: 20px;
+    white-space:nowrap;
+}
+
+.TMCWPiconFormato { 
+    display: inline-table;
+    width: 20px;
+    height: 20px;
+    position: relative;
+    background: url(/_layouts/images/icgen.gif) no-repeat;
+    vertical-align: middle;
+}
+
+.TMCWPiconGroupBy {
+    display: inline-block;
+    height: 20px;
+    min-width: 20px;
+    padding-left: 20px;
+    background: url('/_layouts/images/folder.gif') no-repeat;
+}
+
+.TMCWPGroupColFil {
+    overflow: hidden;
+}
+
+.TMCWPcolumnContainer {
+	float: left;
+    width: 96%;
+    margin-left: 2%;
+    margin-top: 1%;
+}
+
+.TMCWPfilterContainer {
+    float: left;
+    width: 96%;
+    margin-left: 2%;
+    margin-top: 1%;
+}
+
+.TMCWPsortContainer {
+	float: left;
+    width: 96%;
+    margin-left: 2%;
+}
+
+.TMCWPgroupByContainer {
+    width: 48%;
+    margin-left: 2%;
+    float: left;
+}
+
+.TMCWPReload {
+    clear: left;
+    margin-left: 2%;
+    width: 96%;
+    text-align: right;
+}
+
+
+.TMCWPButtonReload {
+    width: 100px;
+    height: 26px;
+    cursor: pointer;
+    margin: 10px 0px 10px 0px;
+}
+
+.TMCWPText {
+	width: 99%;
+}
+
+.TMCWPText.TMCWPlink {
+	width: 100%;
+}
+
+.TMCWPButtonLink {
+	cursor: pointer;
+	width: 100%;
+	height: 26px;
+}
+
+.TMCWPSearchLink {
+	width: 100%;
+	height: auto;
+	overflow: auto;
+	display: none;
+	margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.TMCWPSearchLink.TMCWPactive {
+	display: table;
+}
+
+.TMCWPLoader {
+	position: relative;
+	left: 0px !important;
+	top: 0px !important;
+	border: none;
+    height: 100px;
+    margin-top: 50px; 
+    text-align:center;
+}
+
+.TMCWPPageSizeContainer {
+	width: 46%;
+	margin-left: 2%;
+	margin-right: 2%;
+    float: left;
+}
+
+.TMCWP {
+	display: none;
+	-moz-box-sizing: border-box;
+    -webkit-box-sizing: border-box;
+    -ms-box-sizing: border-box;
+	box-sizing: border-box;
+}
+
+.TMCWP.TMCWPactive {
+	display: block;
+}
+
+.TMCWPSearchLinkTextContainer{
+	width: 90%;
+	display:table-cell;
+	vertical-align: middle;
+	padding-right: 10px;
+    padding-left: 10px;
+}
+
+.TMCWPSearchLinkTitleContainer{
+	/* display:table-cell; */
+	vertical-align: middle;
+}
+
+.TMCWPSearchLinkButtonContainer{
+	width: 10%;
+	display:table-cell;
+	vertical-align: middle;
+}
+
+.TMCWPSearchLinkInfoContainer{
+	/* display:table-cell; */
+	padding-left: 5px;
+	vertical-align: middle;
+	width: 24px;
+	height: 24px;
+}
+
+.TMCWPInfoIcon{
+	cursor: pointer;
+}
+
+.TMCWPiconFormato.TMCWPaccdb{
+	background: url('/_layouts/images/icaccdb.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPaccdt{
+	background: url('/_layouts/images/icaccdb.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPaccdc{
+	background: url('/_layouts/images/icaccdb.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPaccde{
+	background: url('/_layouts/images/icaccde.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPaccdr{
+	background: url('/_layouts/images/icaccde.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPasax{
+	background: url('/_layouts/images/icasax.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPascx{
+	background: url('/_layouts/images/icascx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPasmx{
+	background: url('/_layouts/images/icasmx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPasp{
+	background: url('/_layouts/images/ichtm.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPaspx{
+	background: url('/_layouts/images/ichtm.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPbmp{
+	background: url('/_layouts/images/icbmp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPcat{
+	background: url('/_layouts/images/iccat.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPchm{
+	background: url('/_layouts/images/icchm.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPconfig{
+	background: url('/_layouts/images/icconfig.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPcss{
+	background: url('/_layouts/images/iccss.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdb{
+	background: url('/_layouts/images/icdb.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdib{
+	background: url('/_layouts/images/icdib.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdisc{
+	background: url('/_layouts/images/icdisc.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdoc{
+	background: url('/_layouts/images/icdoc.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdocm{
+	background: url('/_layouts/images/icdocx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdocx{
+	background: url('/_layouts/images/icdocx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdot{
+	background: url('/_layouts/images/icdot.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdotm{
+	background: url('/_layouts/images/icdotx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdotx{
+	background: url('/_layouts/images/icdotx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdvd{
+	background: url('/_layouts/images/icdvd.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdwp{
+	background: url('/_layouts/images/icdwp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPdwt{
+	background: url('/_layouts/images/icdwt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPeml{
+	background: url('/_layouts/images/iceml.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPest{
+	background: url('/_layouts/images/icest.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPfwp{
+	background: url('/_layouts/images/icfwp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPgif{
+	background: url('/_layouts/images/icgif.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPhlp{
+	background: url('/_layouts/images/ichlp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPhta{
+	background: url('/_layouts/images/ichta.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPhtm{
+	background: url('/_layouts/images/ichtm.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPhtml{
+	background: url('/_layouts/images/ichtm.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPhtt{
+	background: url('/_layouts/images/ichtt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPinf{
+	background: url('/_layouts/images/icinf.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPini{
+	background: url('/_layouts/images/icini.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPjfif{
+	background: url('/_layouts/images/icjfif.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPjpe{
+	background: url('/_layouts/images/icjpe.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPjpeg{
+	background: url('/_layouts/images/icjpeg.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPjpg{
+	background: url('/_layouts/images/icjpg.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPjs{
+	background: url('/_layouts/images/icjs.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPjse{
+	background: url('/_layouts/images/icjse.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPlog{
+	background: url('/_layouts/images/iclog.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmaster{
+	background: url('/_layouts/images/icmaster.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmht{
+	background: url('/_layouts/images/icmht.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmhtml{
+	background: url('/_layouts/images/icmht.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmpd{
+	background: url('/_layouts/images/icmpd.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmpp{
+	background: url('/_layouts/images/icmpp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmps{
+	background: url('/_layouts/images/icmps.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmpt{
+	background: url('/_layouts/images/icmpt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmpw{
+	background: url('/_layouts/images/icmpw.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmpx{
+	background: url('/_layouts/images/icmpx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmsg{
+	background: url('/_layouts/images/icmsg.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmsi{
+	background: url('/_layouts/images/icmsi.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPmsp{
+	background: url('/_layouts/images/icmsp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPocx{
+	background: url('/_layouts/images/icocx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPodc{
+	background: url('/_layouts/images/icodc.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPodp{
+	background: url('/_layouts/images/icodp.png') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPodt{
+	background: url('/_layouts/images/icodt.png') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPods{
+	background: url('/_layouts/images/icods.png') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPone{
+	background: url('/_layouts/images/icone.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPonepkg{
+	background: url('/_layouts/images/iconp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPonetoc2{
+	background: url('/_layouts/images/icont.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpng{
+	background: url('/_layouts/images/icpng.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpot{
+	background: url('/_layouts/images/icpot.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpotm{
+	background: url('/_layouts/images/icpotx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpotx{
+	background: url('/_layouts/images/icpotx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPppt{
+	background: url('/_layouts/images/icppt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpptm{
+	background: url('/_layouts/images/icpptx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpptx{
+	background: url('/_layouts/images/icpptx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpps{
+	background: url('/_layouts/images/icpps.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPppsx{
+	background: url('/_layouts/images/icppsx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpsp{
+	background: url('/_layouts/images/icpsp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpsd{
+	background: url('/_layouts/images/icbmp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPptm{
+	background: url('/_layouts/images/icptm.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPptt{
+	background: url('/_layouts/images/icptt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpub{
+	background: url('/_layouts/images/icpub.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPrtf{
+	background: url('/_layouts/images/icrtf.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPstp{
+	background: url('/_layouts/images/icstp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPstt{
+	background: url('/_layouts/images/icstt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPtif{
+	background: url('/_layouts/images/ictif.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPtiff{
+	background: url('/_layouts/images/ictiff.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPtxt{
+	background: url('/_layouts/images/ictxt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvbe{
+	background: url('/_layouts/images/icvbe.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvbs{
+	background: url('/_layouts/images/icvbs.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvdx{
+	background: url('/_layouts/images/icvdx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvsd{
+	background: url('/_layouts/images/icvsd.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvsl{
+	background: url('/_layouts/images/icvsl.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvss{
+	background: url('/_layouts/images/icvss.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvst{
+	background: url('/_layouts/images/icvst.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvsu{
+	background: url('/_layouts/images/icvsu.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvsw{
+	background: url('/_layouts/images/icvsw.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvsx{
+	background: url('/_layouts/images/icvsx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPvtx{
+	background: url('/_layouts/images/icvtx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwebpart{
+	background: url('/_layouts/images/icdwp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwm{
+	background: url('/_layouts/images/icwm.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwma{
+	background: url('/_layouts/images/icwma.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwmd{
+	background: url('/_layouts/images/icwmd.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwmp{
+	background: url('/_layouts/images/icwmp.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwms{
+	background: url('/_layouts/images/icwms.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwmv{
+	background: url('/_layouts/images/icwmv.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwmx{
+	background: url('/_layouts/images/icwmx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwmz{
+	background: url('/_layouts/images/icwmz.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPwsf{
+	background: url('/_layouts/images/icwsf.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxls{
+	background: url('/_layouts/images/icxls.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxlsb{
+	background: url('/_layouts/images/icxlsx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxlsm{
+	background: url('/_layouts/images/icxlsx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxlsx{
+	background: url('/_layouts/images/icxlsx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxlt{
+	background: url('/_layouts/images/icxlt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxltb{
+	background: url('/_layouts/images/icxltx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxltm{
+	background: url('/_layouts/images/icxltx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxltx{
+	background: url('/_layouts/images/icxltx.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxml{
+	background: url('/_layouts/images/icxml.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxps{
+	background: url('/_layouts/images/icxps.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxsd{
+	background: url('/_layouts/images/icxsd.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxsl{
+	background: url('/_layouts/images/icxsl.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxsn{
+	background: url('/_layouts/images/icxsn.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPxslt{
+	background: url('/_layouts/images/icxslt.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPzip{
+	background: url('/_layouts/images/iczip.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpdf {
+    background: url('/sites/PDES/siteassets/WebParts/TMCWP/images/acrobat_reader.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPpdf_temp {
+    background: url('/sites/PDES/siteassets/WebParts/TMCWP/images/acrobat_reader.gif') no-repeat;
+}
+
+.TMCWPiconFormato.TMCWPfolder {
+    background: url('/_layouts/images/folder.gif') no-repeat;
+}
+.ms-webpart-titleText-TMCWP{
+	font-weight: 600;
+}

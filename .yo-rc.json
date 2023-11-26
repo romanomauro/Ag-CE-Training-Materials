@@ -1,0 +1,16 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "version": "1.14.0",
+    "libraryName": "ag-ce-training-materials",
+    "libraryId": "14a5faae-8e86-4c1e-bd2e-814c0eeadc8e",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "Ag&Ce Training Materials",
+    "solutionShortDescription": "Ag&Ce Training Materials description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
