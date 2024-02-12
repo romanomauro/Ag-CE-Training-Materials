@@ -1,5 +1,6 @@
 ﻿
 var TMCWPUtils = function () {
+    
     var basePath = '/sites/PDES/siteassets/WebParts/TMCWP/';
 
     //Shared Objects (key: webpartid) between multiple web parts
@@ -63,6 +64,7 @@ var TMCWPUtils = function () {
                         TMCWPUtils.Log("info", "Reading Configuration File...");
                         //var siteAssetsUrl = SP.ClientContext.get_current().get_url().split("/SitePages")[0] + siteAssetsListRef;
                         var siteAssetsUrl = document.URL.split("/SitePages")[0] + siteAssetsListRef;
+                        //var siteAssetsUrl = SP.ClientContext.get_current().get_url() + siteAssetsListRef
                         
                         TMCWPUtils.Log("info", "The siteAssetUrl is: " + siteAssetsUrl);
                         TMCWPUtils.readFileNew(webPart, siteAssetsUrl, configFilename[webPartId], function (err, config) {
@@ -688,7 +690,7 @@ var TMCWPUtils = function () {
             var requiredFilters = new Array();
             var requiredSorts = new Array();
 
-            //Arrays prepared for jqWidgets
+            //Arrays prepared for $Widgets
             var extractedColumns = new Array();
             var extractedGroupBy = {};
             var extractedFilters = new Array();

@@ -11,18 +11,19 @@ import * as strings from 'AgCeTrainingMaterialsWebPartStrings';
 import { Environment, EnvironmentType, DisplayMode } from '@microsoft/sp-core-library';
 import * as TMCWP_Export from './TMCWP_Export';
 //import * as TMCWP from './TMCWP';
-import 'jquery';
-import 'sp-init';
-import 'microsoft-ajax';
-import 'sp-runtime';
-import 'sharepoint';
-import 'sp-taxonomy';
+import { SPComponentLoader } from '@microsoft/sp-loader';
+//import 'jquery';
+// import 'sp-init';
+// import 'microsoft-ajax';
+// import 'sp-runtime';
+// import 'sharepoint';
+// import 'sp-taxonomy';
 import 'camljs';
-import 'jqx';
+//import 'jqx';
 import 'TMCWP';
 require('../../../src/webparts/agCeTrainingMaterials/TMCWP.css');
 require('../../../src/webparts/agCeTrainingMaterials/Scripts/jqwidgets/styles/jqx.base.css');
-var SP = <any>require('sharepoint');
+//var SP = <any>require('sharepoint');
 
 
 
@@ -32,14 +33,15 @@ export interface IAgCeTrainingMaterialsWebPartProps {
 }
 
 export default class AgCeTrainingMaterialsWebPart extends BaseClientSideWebPart<IAgCeTrainingMaterialsWebPartProps> {
+  jQuery: any;
 
   public render(): void {
     this.domElement.innerHTML = `
     <div class="ms-webpart-chrome-title" id="WebPartWPQ5_ChromeTitle">
-	<span title="Ag &amp; CE Training Materials - Allows authors to enter rich text content." id="WebPartTitleWPQ5"
+	<span title="Ag &amp; CE Technical Materials - Allows authors to enter rich text content." id="WebPartTitleWPQ5"
 		class="js-webpart-titleCell">
 		<h2 style="text-align:justify;" class="ms-webpart-titleText-TMCWP">
-			<span>Ag &amp; CE Training Materials</span><span id="WebPartCaptionWPQ5"></span>
+			<span>Ag&amp;Ce Technical Materials</span><span id="WebPartCaptionWPQ5"></span>
 		</h2>
 	</span>
 </div>
@@ -125,14 +127,49 @@ export default class AgCeTrainingMaterialsWebPart extends BaseClientSideWebPart<
 
 
     if (Environment.type == EnvironmentType.SharePoint) {
-      if (this.displayMode == DisplayMode.Edit) {
-        this.domElement.querySelector(".TMCWPAdminPanel").classList.add("TMCWPactive");
-        //TMCWP_Export.TMCWP_Export();
-        SP.SOD.executeFunc('sp.js', 'SP.ClientContext',TMCWP_Export.TMCWP_Export);
-      } else if (this.displayMode == DisplayMode.Read) {
-        //TMCWP_Export.TMCWP_Export();
-        SP.SOD.executeFunc('sp.js', 'SP.ClientContext',TMCWP_Export.TMCWP_Export);
-      }
+      SPComponentLoader.loadScript('https://code.jquery.com/jquery-2.1.1.min.js', {
+        globalExportsName: 'jQuery'
+      }).then(($: any) => {
+        this.jQuery = $;
+        SPComponentLoader.loadScript('https://cdnjs.cloudflare.com/ajax/libs/jqwidgets/18.0.0/jqwidgets/jqx-all.js', {
+          globalExportsName: 'jQuery'
+        })
+      }).then(() => {
+
+        return SPComponentLoader.loadScript('/_layouts/15/init.js', {
+          globalExportsName: '$_global_init'
+        })
+      })
+        .then((): Promise<{}> => {
+          return SPComponentLoader.loadScript('/_layouts/15/MicrosoftAjax.js', {
+            globalExportsName: 'Sys'
+          });
+        })
+        .then((): Promise<{}> => {
+          return SPComponentLoader.loadScript('/_layouts/15/SP.Runtime.js', {
+            globalExportsName: 'SP'
+          });
+        })
+        .then((): Promise<{}> => {
+          return SPComponentLoader.loadScript('/_layouts/15/sp.js', {
+            globalExportsName: 'SP'
+          });
+        })
+        .then((): Promise<{}> => {
+          return SPComponentLoader.loadScript('/_layouts/15/SP.Taxonomy.js', {
+            globalExportsName: 'SP'
+          });
+        })
+        .then(() => {
+          if (this.displayMode == DisplayMode.Edit) {
+            this.domElement.querySelector(".TMCWPAdminPanel").classList.add("TMCWPactive");
+            //TMCWP_Export.TMCWP_Export();
+            SP.SOD.executeFunc('sp.js', 'SP.ClientContext', TMCWP_Export.TMCWP_Export);
+          } else if (this.displayMode == DisplayMode.Read) {
+            //TMCWP_Export.TMCWP_Export();
+            SP.SOD.executeFunc('sp.js', 'SP.ClientContext', TMCWP_Export.TMCWP_Export);
+          }
+        });
     }
 
   }

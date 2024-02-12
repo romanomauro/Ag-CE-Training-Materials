@@ -16,45 +16,14 @@
       "path": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.3/jquery.js",
       "globalName": "jQuery"
     },
-    "sp-init": {
-      "path": "https://cnhind.sharepoint.com/_layouts/15/init.js",
-      "globalName": "$_global_init"
-    },
-    "microsoft-ajax": {
-      "path": "https://cnhind.sharepoint.com/_layouts/15/MicrosoftAjax.js",
-      "globalName": "Sys",
-      "globalDependencies": [
-        "sp-init"
-      ]
-    },
-    "sp-runtime": {
-      "path": "https://cnhind.sharepoint.com/_layouts/15/SP.Runtime.js",
-      "globalName": "SP",
-      "globalDependencies": [
-        "microsoft-ajax"
-      ]
-    },
-    "sharepoint": {
-      "path": "https://cnhind.sharepoint.com/_layouts/15/SP.js",
-      "globalName": "SP",
-      "globalDependencies": [
-        "sp-runtime"
-      ]
-    },
-    "sp-taxonomy": {
-      "path": "https://cnhind.sharepoint.com/_layouts/15/SP.Taxonomy.js",
-      "globalName": "SP",
-      "globalDependencies": [
-        "sharepoint"
-      ]
-    },
+    
     "camljs": {
       "path": "./src/webparts/agCeTrainingMaterials/Scripts/camljs.js",
       "globalName": "Camljs"
     },
     "jqx": {
       "path": "./src/webparts/agCeTrainingMaterials/Scripts/jqwidgets/jqx-all.js",
-      "globalName": "Jqx",
+      "globalName": "jqx",
       "globalDependencies": [
         "jquery"
       ]

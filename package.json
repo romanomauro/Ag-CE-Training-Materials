@@ -14,15 +14,18 @@
     "@microsoft/sp-office-ui-fabric-core": "1.14.0",
     "@microsoft/sp-property-pane": "1.14.0",
     "@microsoft/sp-webpart-base": "1.14.0",
-    "@pnp/core": "^3.9.0"
+    "@pnp/core": "^3.9.0",
+    "@types/jquery": "^3.5.29"
   },
   "devDependencies": {
-    "@microsoft/sp-build-web": "1.14.0",
-    "@microsoft/sp-tslint-rules": "1.14.0",
-    "@microsoft/sp-module-interfaces": "1.14.0",
     "@microsoft/rush-stack-compiler-3.9": "0.4.47",
-    "gulp": "~4.0.2",
+    "@microsoft/sp-build-web": "1.14.0",
+    "@microsoft/sp-module-interfaces": "1.14.0",
+    "@microsoft/sp-tslint-rules": "1.14.0",
+    "@types/microsoft-ajax": "0.0.40",
+    "@types/sharepoint": "^2016.1.14",
+    "@types/webpack-env": "1.13.1",
     "ajv": "~5.2.2",
-    "@types/webpack-env": "1.13.1"
+    "gulp": "~4.0.2"
   }
 }
