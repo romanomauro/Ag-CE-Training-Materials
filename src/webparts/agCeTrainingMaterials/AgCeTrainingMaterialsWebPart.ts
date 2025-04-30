@@ -38,10 +38,10 @@ export default class AgCeTrainingMaterialsWebPart extends BaseClientSideWebPart<
   public render(): void {
     this.domElement.innerHTML = `
     <div class="ms-webpart-chrome-title" id="WebPartWPQ5_ChromeTitle">
-	<span title="Ag &amp; CE Technical Materials - Allows authors to enter rich text content." id="WebPartTitleWPQ5"
+	<span title="Technical Materials - Allows authors to enter rich text content." id="WebPartTitleWPQ5"
 		class="js-webpart-titleCell">
 		<h2 style="text-align:justify;" class="ms-webpart-titleText-TMCWP">
-			<span>Ag&amp;Ce Technical Materials</span><span id="WebPartCaptionWPQ5"></span>
+			<span>Technical Materials</span><span id="WebPartCaptionWPQ5"></span>
 		</h2>
 	</span>
 </div>

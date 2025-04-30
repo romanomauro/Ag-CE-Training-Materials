@@ -11,9 +11,9 @@ var TMCWPUtils = function () {
 
     //Shared Constants (for all web parts)
     var filenameTemplate = "TMCWP_Conf_Template.xml";
-    var sTMCSite = "/sites/PDES/TrainingMaterialsCenter/";
-    var sTMCDLExternal = "TrainingMaterials";
-    var sTMCDLInternal = "TrainingMaterials";
+    var sTMCSite = "/sites/PDES/TMC/";
+    var sTMCDLExternal = "TM";
+    var sTMCDLInternal = "Technical Materials";
     var sTMCViewWithOutFolders = "/Forms/12_WithoutFolders1.aspx";
     var sTMCSearchPage = "/sites/PDES/search/Pages/TMCresults.aspx"
     var sParDefault = "";
