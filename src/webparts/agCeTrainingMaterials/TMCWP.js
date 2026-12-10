@@ -1,6 +1,12 @@
-﻿
+﻿console.log("TMCWP - jQuery at module initialization:", {
+    jqueryVersion: window.jQuery?.fn?.jquery,
+    dollarVersion: window.$?.fn?.jquery,
+    treeGridAvailable: typeof window.jQuery?.fn?.jqxTreeGrid,
+    jqxFrameworkType: typeof window.jqxBaseFramework
+});
+
 var TMCWPUtils = function () {
-    
+
     var basePath = '/sites/PDES/siteassets/WebParts/TMCWP/';
 
     //Shared Objects (key: webpartid) between multiple web parts
@@ -1635,10 +1641,12 @@ var TMCWPUtils = function () {
             return callback
         }
     }
-
-
 }();
+
+window.TMCWPUtils = TMCWPUtils;
+
 $(document).ready(function () {
+
    // TMCWPUtils.init();
 
     /*$("input[id='TMCSearchEngine']").keypress(function(e) {
@@ -1718,13 +1726,3 @@ function waitForElm(selector) {
         });
     });
 }
-  
-
-
-
-
-
-
-
-
-

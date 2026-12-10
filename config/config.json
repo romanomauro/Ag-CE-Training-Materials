@@ -12,30 +12,30 @@
     }
   },
   "externals": {
-    "jquery": {
-      "path": "https://cdnjs.cloudflare.com/ajax/libs/jquery/1.11.3/jquery.js",
-      "globalName": "jQuery"
-    },
-    
-    "camljs": {
-      "path": "./src/webparts/agCeTrainingMaterials/Scripts/camljs.js",
-      "globalName": "Camljs"
-    },
-    "jqx": {
-      "path": "./src/webparts/agCeTrainingMaterials/Scripts/jqwidgets/jqx-all.js",
-      "globalName": "jqx",
-      "globalDependencies": [
-        "jquery"
-      ]
-    },
-    "TMCWP": {
-      "path": "./src/webparts/agCeTrainingMaterials/TMCWP.js",
-      "globalName": "TMCWP",
-      "globalDependencies": [
-        "jquery"
-      ]
-    }
+  "jquery": {
+    "path": "./node_modules/jquery/dist/jquery.min.js",
+    "globalName": "jQuery"
   },
+  "camljs": {
+    "path": "./src/webparts/agCeTrainingMaterials/Scripts/camljs.js",
+    "globalName": "Camljs"
+  },
+  "jqx": {
+    "path": "./src/webparts/agCeTrainingMaterials/Scripts/jqwidgets/jqx-all.js",
+    "globalName": "jqx",
+    "globalDependencies": [
+      "jquery"
+    ]
+  },
+  "TMCWP": {
+    "path": "./src/webparts/agCeTrainingMaterials/TMCWP.js",
+    "globalName": "TMCWP",
+    "globalDependencies": [
+      "jquery",
+      "jqx"
+    ]
+  }
+},
   "localizedResources": {
     "AgCeTrainingMaterialsWebPartStrings": "lib/webparts/agCeTrainingMaterials/loc/{locale}.js"
   }

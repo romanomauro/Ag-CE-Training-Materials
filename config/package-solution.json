@@ -3,7 +3,7 @@
   "solution": {
     "name": "AgCe training materials",
     "id": "14a5faae-8e86-4c1e-bd2e-814c0eeadc8e",
-    "version": "1.0.0.50",
+    "version": "2026.12.10.16",
     "includeClientSideAssets": true,
     "skipFeatureDeployment": true,
     "isDomainIsolated": false,
