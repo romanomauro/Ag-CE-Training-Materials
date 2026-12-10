@@ -1,11 +1,6 @@
-﻿console.log("TMCWP - jQuery at module initialization:", {
-    jqueryVersion: window.jQuery?.fn?.jquery,
-    dollarVersion: window.$?.fn?.jquery,
-    treeGridAvailable: typeof window.jQuery?.fn?.jqxTreeGrid,
-    jqxFrameworkType: typeof window.jqxBaseFramework
-});
+﻿var TMCWPPrivateJQuery = window.jqxBaseFramework;
 
-var TMCWPUtils = function () {
+var TMCWPUtils = (function ($) {
 
     var basePath = '/sites/PDES/siteassets/WebParts/TMCWP/';
 
@@ -1641,20 +1636,13 @@ var TMCWPUtils = function () {
             return callback
         }
     }
-}();
+})(TMCWPPrivateJQuery);
 
 window.TMCWPUtils = TMCWPUtils;
 
-$(document).ready(function () {
+TMCWPPrivateJQuery(document).ready(function () {
 
-   // TMCWPUtils.init();
-
-    /*$("input[id='TMCSearchEngine']").keypress(function(e) {
-        if (e.which == 13) {
-            TMCWPUtils.search(e.target);
-        }
-    });
-    */
+    var $ = TMCWPPrivateJQuery;
 
     /* Fix for Chrome Key Enter */
     var disableFormSubmitDueToBug = false;

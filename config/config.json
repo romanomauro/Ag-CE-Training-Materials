@@ -22,7 +22,7 @@
   },
   "jqx": {
     "path": "./src/webparts/agCeTrainingMaterials/Scripts/jqwidgets/jqx-all.js",
-    "globalName": "jqx",
+    "globalName": "jqxBaseFramework",
     "globalDependencies": [
       "jquery"
     ]

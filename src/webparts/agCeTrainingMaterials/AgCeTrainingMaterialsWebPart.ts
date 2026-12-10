@@ -10,21 +10,14 @@ import { BaseClientSideWebPart } from '@microsoft/sp-webpart-base';
 import * as strings from 'AgCeTrainingMaterialsWebPartStrings';
 import { Environment, EnvironmentType, DisplayMode } from '@microsoft/sp-core-library';
 import * as TMCWP_Export from './TMCWP_Export';
-//import * as TMCWP from './TMCWP';
+
 import { SPComponentLoader } from '@microsoft/sp-loader';
 
 import 'jquery';
-
-// import 'sp-init';
-// import 'microsoft-ajax';
-// import 'sp-runtime';
-// import 'sharepoint';
-// import 'sp-taxonomy';
 import 'camljs';
 import 'jqx';
 import 'TMCWP';
-//require('../../../src/webparts/agCeTrainingMaterials/TMCWP.css');
-//require('../../../src/webparts/agCeTrainingMaterials/Scripts/jqwidgets/styles/jqx.base.css');
+
 require('./TMCWP.css');
 require('./Scripts/jqwidgets/styles/jqx.base.css');
 
@@ -61,7 +54,7 @@ export default class AgCeTrainingMaterialsWebPart extends BaseClientSideWebPart<
     <div class="TMCWPContainer">
     <div class="TMCWPMainPanel TMCWPAdminPanel">
         <div class="TMCWPHeaderPanel TMCWPHeaderAdminPanel">
-            <h2 class="TMCWPchoose TMCWPchooseAdmin">Admin Operations (v2026.12.10.15):</h2>
+            <h2 class="TMCWPchoose TMCWPchooseAdmin">Admin Operations (v2026.12.10.18):</h2>
         </div>
         <div class="TMCWPGroupColFil">
             <div class="TMCWPcolumnContainer">
